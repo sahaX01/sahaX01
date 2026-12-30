@@ -15,7 +15,7 @@
   <a href="https://leetcode.com/u/Subhsa/">
     <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://codeforces.com/profile/sahaX01"
+  <a href="https://codeforces.com/profile/sahaX01">
     <img src="https://img.shields.io/badge/-Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white" />
   </a>
 <a href="https://www.codechef.com/users/subhamsaha01">
